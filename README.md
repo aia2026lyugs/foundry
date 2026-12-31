@@ -18,6 +18,7 @@
 | [Developer Guidelines](./docs/dev/README.md)
 | [Contributing](./CONTRIBUTING.md)
 | [Crate Docs](https://foundry-rs.github.io/foundry)
+| [简体中文](./README.zh-CN.md)
 
 </div>
 
